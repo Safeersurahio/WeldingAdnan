@@ -85,19 +85,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Staggered Service Cards
-        gsap.from(".service-card", {
-            y: 60,
-            opacity: 0,
-            duration: 0.8,
-            stagger: 0.2,
-            ease: "power2.out",
-            scrollTrigger: {
-                trigger: ".services-grid",
-                start: "top 80%",
-            }
-        });
-
         // 6. Gallery Hover & Reveal
         gsap.from(".gallery-item", {
             scale: 0.5,
@@ -129,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // 8. Mobile Menu Toggle (Simplified)
         const menuBtn = document.querySelector('.mobile-menu-btn');
         const navLinks = document.querySelector('.nav-links');
-        
+
         menuBtn.addEventListener('click', () => {
             // This would normally open a full screen menu, keeping it simple for now
             alert("Mobile Menu: Please use the floating WhatsApp or Call buttons for immediate contact!");
